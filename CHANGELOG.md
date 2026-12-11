@@ -2,6 +2,15 @@
 All notable changes to this project will be documented in this file. See [conventional commits](https://www.conventionalcommits.org/) for commit guidelines.
 
 - - -
+## [v1.4.0](https://github.com/hafihaf123/nix_devenvs/compare/9e731b361beea4d96248d1e5cab84ed00ccef25b..v1.4.0) - 2026-12-11
+#### Features
+- add html devshell - ([75b49da](https://github.com/hafihaf123/nix_devenvs/commit/75b49da232255f6052e99487c66e83b5bc6a51a0)) - [@hafihaf123](https://github.com/hafihaf123)
+#### Build system
+- update flake - ([a558c55](https://github.com/hafihaf123/nix_devenvs/commit/a558c5586ffcc4b68841c459acb0f295d690eeb1)) - [@hafihaf123](https://github.com/hafihaf123)
+- update flake - ([9e731b3](https://github.com/hafihaf123/nix_devenvs/commit/9e731b361beea4d96248d1e5cab84ed00ccef25b)) - [@hafihaf123](https://github.com/hafihaf123)
+
+- - -
+
 ## [v1.3.0](https://github.com/hafihaf123/nix_devenvs/compare/3c323ae9d249335b25a03a06f4ba63e95ba8f86b..v1.3.0) - 2026-06-20
 #### Features
 - (**nu**) add nu.nix devShell - ([f475229](https://github.com/hafihaf123/nix_devenvs/commit/f475229cc6f097b15d0b138e45550dc4363c2c7a)) - [@hafihaf123](https://github.com/hafihaf123)
