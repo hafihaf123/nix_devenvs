@@ -20,6 +20,7 @@
         ./envs/node.nix
         ./envs/java.nix
         ./envs/nu.nix
+        ./envs/html.nix
       ];
 
       # SUPPORTED ARCHITECTURES
